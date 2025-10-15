@@ -2,9 +2,9 @@
 # Introduction
 This is my first Repository made for educational purpose.
 Please stay connected to find out more
-# About Repository
+## About Repository
 Something about why and when this was created.
-# About me
+## About me
 ___
 Hello friends,
 Prasahant Chavan here, Explaining how to make a new wiki page for a GitHub repository..
